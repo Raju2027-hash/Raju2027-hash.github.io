@@ -1,103 +1,317 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Andappa - Computer Science Engineering student portfolio">
-  <title>Andappa | Portfolio</title>
-  <style>
-    :root{--navy:#10243a;--blue:#245b91;--ink:#182638;--muted:#627184;--bg:#f5f7fb;--line:#e3e9f0;--white:#fff}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
-    header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-    nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-    .brand{font-weight:800;letter-spacing:.08em;color:var(--navy);font-size:1.08rem}
-    .navlinks{display:flex;gap:25px;color:#526174;font-size:.92rem}
-    .navlinks a:hover{color:var(--blue)}
-    .hero{padding:88px 0 78px;background:linear-gradient(120deg,#10243a 0%,#173c61 65%,#245b91 100%);color:white}
-    .hero-grid{display:grid;grid-template-columns:1.5fr .7fr;align-items:center;gap:45px}
-    .eyebrow{color:#b9d7f3;text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:700}
-    h1{font-size:clamp(2.6rem,6vw,4.5rem);line-height:1.08;margin:14px 0 16px;letter-spacing:-.04em}
-    .hero p{max-width:650px;color:#d9e5f0;font-size:1.08rem;margin:0 0 28px}
-    .actions{display:flex;flex-wrap:wrap;gap:12px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:8px;font-weight:700;font-size:.92rem;border:1px solid transparent}
-    .btn-light{background:white;color:var(--navy)}.btn-outline{border-color:#9eb8d1;color:white}
-    .monogram{width:210px;height:210px;border-radius:28px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.09);display:grid;place-items:center;margin:auto;font-size:4.4rem;font-weight:800;letter-spacing:-.08em;color:#e8f2fc}
-    section{padding:68px 0}.section-head{margin-bottom:28px}
-    .kicker{color:var(--blue);font-size:.75rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
-    h2{font-size:2rem;color:var(--navy);margin:5px 0 8px;letter-spacing:-.025em}
-    .lead{color:var(--muted);max-width:720px;margin:0}
-    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-    .card{background:white;border:1px solid var(--line);border-radius:14px;padding:25px;box-shadow:0 8px 24px rgba(20,43,69,.045)}
-    .card h3{margin:0 0 8px;color:var(--navy);font-size:1.12rem}
-    .card p{margin:0;color:var(--muted)}
-    .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-    .chip{padding:8px 13px;border-radius:7px;background:#edf3f9;color:#214d77;font-size:.9rem;font-weight:700}
-    .project-top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}
-    .tag{font-size:.75rem;font-weight:700;color:#245b91;background:#edf3f9;padding:5px 9px;border-radius:5px;white-space:nowrap}
-    .meta{color:#718096;font-size:.9rem;margin:8px 0 14px}
-    .link{display:inline-block;color:#245b91;font-weight:700;margin-top:14px}
-    .contact{background:#eaf0f6}
-    .contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
-    .contact-list{display:grid;gap:10px;color:#425368}
-    footer{background:#10243a;color:#cbd7e3;padding:24px 0;font-size:.85rem}
-    @media(max-width:720px){.navlinks{gap:12px;font-size:.8rem}.hero{padding:62px 0}.hero-grid,.grid-2,.contact-grid{grid-template-columns:1fr}.monogram{width:140px;height:140px;font-size:3rem;grid-row:1}.hero-grid{gap:28px}section{padding:52px 0}}
-    @media(max-width:430px){.navlinks a:nth-child(2){display:none}.brand{font-size:.95rem}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Andappa G - Computer Science Engineering Student Portfolio">
+<title>Andappa G | Developer Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:Segoe UI,Arial,sans-serif;
+  background:#f5f7fb;color:#1c2939;line-height:1.7
+}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1100px;margin:auto}
+
+/* Navigation */
+header{
+  background:#101e32;color:white;
+  position:sticky;top:0;z-index:10;
+  box-shadow:0 3px 15px #0002
+}
+nav{
+  min-height:72px;display:flex;
+  justify-content:space-between;align-items:center;gap:20px
+}
+.logo{font-size:23px;font-weight:800;letter-spacing:1px}
+.logo span{color:#60a5fa}
+.nav-links{display:flex;gap:27px;align-items:center}
+.nav-links a{font-size:14px;color:#d6e2f0}
+.nav-links a:hover{color:#60a5fa}
+
+/* Hero */
+.hero{
+  background:linear-gradient(125deg,#101e32,#183c62);
+  color:white;padding:95px 0
+}
+.hero-content{
+  display:grid;grid-template-columns:1.5fr .8fr;
+  gap:45px;align-items:center
+}
+.small-title{
+  color:#75b9ff;text-transform:uppercase;
+  letter-spacing:3px;font-size:13px;font-weight:bold
+}
+.hero h1{
+  font-size:clamp(40px,6vw,65px);
+  line-height:1.15;margin:15px 0
+}
+.hero h1 span{color:#65b3ff}
+.hero p{color:#d4e1ee;max-width:620px;margin-bottom:28px}
+.buttons{display:flex;gap:13px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:12px 22px;
+  border-radius:7px;font-weight:700;font-size:14px;
+  transition:.2s
+}
+.btn-primary{background:#60a5fa;color:#10243a}
+.btn-outline{border:1px solid #a9c8e8;color:white}
+.btn:hover{transform:translateY(-3px);opacity:.9}
+.profile{
+  width:230px;height:230px;border-radius:50%;
+  background:linear-gradient(135deg,#245b91,#60a5fa);
+  border:7px solid #ffffff25;
+  display:flex;align-items:center;justify-content:center;
+  margin:auto;font-size:75px;font-weight:800;color:white;
+  box-shadow:0 15px 40px #0004
+}
+
+/* Sections */
+section{padding:75px 0}
+.section-heading{text-align:center;margin-bottom:38px}
+.section-heading span{
+  color:#2563a6;font-size:12px;
+  font-weight:800;letter-spacing:3px;text-transform:uppercase
+}
+.section-heading h2{
+  color:#10243a;font-size:32px;margin-top:5px
+}
+.section-heading p{color:#718096;margin-top:8px}
+.about-grid,.contact-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:22px
+}
+.card{
+  background:white;padding:27px;border-radius:13px;
+  border:1px solid #e5eaf1;
+  box-shadow:0 7px 25px #142b4509
+}
+.card h3{color:#173b60;margin-bottom:12px;font-size:19px}
+.card p{color:#667587}
+.info-line{margin:10px 0;color:#536477}
+.info-line strong{color:#193c60}
+
+/* Skills */
+.skills{
+  display:grid;grid-template-columns:repeat(5,1fr);gap:15px
+}
+.skill{
+  background:white;padding:22px 10px;text-align:center;
+  border:1px solid #e4eaf1;border-radius:10px;
+  font-weight:700;color:#245b91;
+  box-shadow:0 5px 18px #142b4508
+}
+
+/* Project */
+.project-card{
+  background:white;border:1px solid #e4eaf1;
+  border-radius:14px;padding:30px;
+  box-shadow:0 8px 25px #142b4509
+}
+.project-top{
+  display:flex;justify-content:space-between;
+  align-items:center;gap:12px;flex-wrap:wrap
+}
+.project-top h3{font-size:22px;color:#173b60}
+.tag{
+  background:#e8f2ff;color:#245b91;
+  padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold
+}
+.project-card p{color:#667587;margin:15px 0}
+.project-link{color:#2563a6;font-weight:700}
+
+/* Contact */
+.contact{background:#eaf0f7}
+.contact-card{background:white;padding:23px;border-radius:10px}
+.contact-card p{margin:9px 0;color:#526477}
+.contact-card a{color:#245b91;font-weight:600;overflow-wrap:anywhere}
+
+/* Footer */
+footer{
+  background:#101e32;color:#bdcbd9;
+  text-align:center;padding:23px;font-size:13px
+}
+
+@media(max-width:750px){
+  .hero{padding:65px 0}
+  .hero-content,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .profile{grid-row:1;width:160px;height:160px;font-size:55px}
+  .skills{grid-template-columns:repeat(2,1fr)}
+  .nav-links{gap:12px}
+  .nav-links a{font-size:12px}
+  section{padding:55px 0}
+}
+@media(max-width:430px){
+  nav{align-items:flex-start;padding:15px 0;flex-direction:column}
+  .nav-links{width:100%;justify-content:space-between}
+  .nav-links a{font-size:11px}
+}
+</style>
 </head>
+
 <body>
-<header><div class="wrap"><nav>
-  <a class="brand" href="#">ANDAPPA</a>
-  <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#project">Project</a><a href="#contact">Contact</a></div>
-</nav></div></header>
+
+<header>
+<div class="container">
+<nav>
+  <a href="#" class="logo">ANDAPPA<span>.</span></a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#project">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+</div>
+</header>
+
 <main>
-  <section class="hero"><div class="wrap hero-grid">
-    <div>
-      <div class="eyebrow">Computer Science Engineering Student</div>
-      <h1>Hello, I'm<br>Andappa.</h1>
-      <p>I'm a third-year B.E. Computer Science Engineering student at Maratha Mandal's Engineering College, Belagavi, interested in learning and building practical software projects.</p>
-      <div class="actions">
-        <a class="btn btn-light" href="Andappa_Resume.pdf" target="_blank">View Resume ↗</a>
-        <a class="btn btn-outline" href="biodata.html">View Biodata</a>
-      </div>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container hero-content">
+  <div>
+    <div class="small-title">Computer Science Engineering Student</div>
+    <h1>Hello, I'm<br><span>Andappa G.</span></h1>
+    <p>
+      I am a third-year B.E. Computer Science Engineering student
+      at Maratha Mandal's Engineering College, Belagavi.
+      I enjoy learning web technologies and developing practical projects.
+    </p>
+    <div class="buttons">
+      <a class="btn btn-primary" href="Andappa_Resume.pdf" target="_blank">View Resume ↗</a>
+      <a class="btn btn-outline" href="biodata.html">My Biodata</a>
     </div>
-    <div class="monogram" aria-label="Andappa initials">A</div>
-  </div></section>
+  </div>
 
-  <section id="about"><div class="wrap">
-    <div class="section-head"><div class="kicker">Introduction</div><h2>About Me</h2>
-      <p class="lead">A brief introduction to my academic background, interests and current work.</p></div>
-    <div class="grid-2">
-      <div class="card"><h3>Education</h3><p><strong>B.E. in Computer Science Engineering</strong><br>Maratha Mandal's Engineering College, Belagavi<br>3rd Year · Expected graduation: 2028<br>CGPA: 7.5</p></div>
-      <div class="card"><h3>Professional Profile</h3><p>Computer Science Engineering student developing practical knowledge through coursework and an agriculture marketplace mini-project. Interested in strengthening programming and web development skills.</p></div>
-    </div>
-  </div></section>
+  <!-- Replace AG with your photo later -->
+  <div class="profile">AG</div>
+</div>
+</section>
 
-  <section id="skills" style="background:#fff"><div class="wrap">
-    <div class="section-head"><div class="kicker">Capabilities</div><h2>Technical Skills</h2><p class="lead">Technologies used in my academic learning and project work.</p></div>
-    <div class="skills"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">MySQL</span></div>
-  </div></section>
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+  <div class="section-heading">
+    <span>Introduction</span>
+    <h2>About Me</h2>
+    <p>Get to know more about my background and interests.</p>
+  </div>
 
-  <section id="project"><div class="wrap">
-    <div class="section-head"><div class="kicker">Selected Work</div><h2>Academic Project</h2><p class="lead">A project developed as part of my engineering learning.</p></div>
+  <div class="about-grid">
     <div class="card">
-      <div class="project-top"><h3>AgriCollect – Agriculture Marketplace</h3><span class="tag">Mini Project</span></div>
-      <div class="meta">PHP · MySQL · HTML · CSS · JavaScript</div>
-      <p>An online agriculture marketplace concept designed to connect farmers and customers. The project includes product browsing and marketplace-related features.</p>
-      <a class="link" href="https://github.com/Raju2027-hash/AgriCollect" target="_blank" rel="noopener">Explore project on GitHub ↗</a>
+      <h3>Who I Am</h3>
+      <p>
+        I am a Computer Science Engineering student interested in
+        programming, web development and technology.
+        I am continuously improving my technical knowledge
+        through academic learning and practical projects.
+      </p>
     </div>
-  </div></section>
 
-  <section class="contact" id="contact"><div class="wrap contact-grid">
-    <div><div class="kicker">Get in touch</div><h2>Let's Connect</h2><p class="lead">Thank you for visiting my portfolio. You can reach me by email or explore my GitHub profile.</p></div>
-    <div class="card contact-list">
-      <div><strong>Email</strong><br><a href="mailto:rg192900@gmail.com">rg192900@gmail.com</a></div>
-      <div><strong>GitHub</strong><br><a href="https://github.com/Raju2027-hash" target="_blank" rel="noopener">github.com/Raju2027-hash</a></div>
-      <div><strong>Documents</strong><br><a href="biodata.html">Biodata</a> · <a href="Andappa_Resume.pdf" target="_blank">Resume PDF</a></div>
+    <div class="card">
+      <h3>Education</h3>
+      <div class="info-line"><strong>Degree:</strong> B.E. Computer Science Engineering</div>
+      <div class="info-line"><strong>College:</strong> Maratha Mandal's Engineering College</div>
+      <div class="info-line"><strong>Location:</strong> Belagavi, Karnataka</div>
+      <div class="info-line"><strong>Year:</strong> 3rd Year</div>
+      <div class="info-line"><strong>CGPA:</strong> 7.5</div>
+      <div class="info-line"><strong>Graduation:</strong> 2028</div>
     </div>
-  </div></section>
+  </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="background:white">
+<div class="container">
+  <div class="section-heading">
+    <span>My Expertise</span>
+    <h2>Technical Skills</h2>
+    <p>Technologies I have learned and used in my projects.</p>
+  </div>
+
+  <div class="skills">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">PHP</div>
+    <div class="skill">MySQL</div>
+  </div>
+</div>
+</section>
+
+<!-- PROJECT -->
+<section id="project">
+<div class="container">
+  <div class="section-heading">
+    <span>My Work</span>
+    <h2>Academic Project</h2>
+    <p>Some practical work from my engineering studies.</p>
+  </div>
+
+  <div class="project-card">
+    <div class="project-top">
+      <h3>AgriCollect</h3>
+      <span class="tag">Mini Project</span>
+    </div>
+    <p><strong>Agriculture Marketplace</strong></p>
+    <p>
+      AgriCollect is an online agriculture marketplace concept
+      designed to connect farmers and customers.
+      It includes product browsing and marketplace-related features.
+    </p>
+    <div class="info-line">
+      <strong>Technologies:</strong> PHP · MySQL · HTML · CSS · JavaScript
+    </div>
+    <a class="project-link"
+       href="https://github.com/Raju2027-hash/AgriCollect"
+       target="_blank" rel="noopener">
+       View Project on GitHub ↗
+    </a>
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="container">
+  <div class="section-heading">
+    <span>Get In Touch</span>
+    <h2>Contact Me</h2>
+    <p>Feel free to connect with me.</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>Email</h3>
+      <p><a href="mailto:rg192900@gmail.com">rg192900@gmail.com</a></p>
+    </div>
+    <div class="contact-card">
+      <h3>GitHub</h3>
+      <p>
+        <a href="https://github.com/Raju2027-hash"
+           target="_blank" rel="noopener">
+           github.com/Raju2027-hash
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:30px">
+    <a class="btn btn-primary" href="biodata.html">View Complete Biodata</a>
+  </div>
+</div>
+</section>
+
 </main>
-<footer><div class="wrap">© 2026 Andappa · Personal Portfolio</div></footer>
+
+<footer>
+  © 2026 Andappa G | Developer Portfolio
+</footer>
+
 </body>
 </html>
