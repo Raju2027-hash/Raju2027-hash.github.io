@@ -60,16 +60,12 @@ nav{
 .btn-outline{border:1px solid #a9c8e8;color:white}
 .btn:hover{transform:translateY(-3px);opacity:.9}
 
-/* Profile Photo */
 .profile{
-  width:230px;
-  height:230px;
-  border-radius:50%;
-  object-fit:cover;
+  width:230px;height:230px;
+  border-radius:50%;object-fit:cover;
   object-position:center;
   border:7px solid #ffffff25;
-  display:block;
-  margin:auto;
+  display:block;margin:auto;
   box-shadow:0 15px 40px #0004;
   background:#245b91;
 }
@@ -119,7 +115,8 @@ section{padding:75px 0}
 .project-top h3{font-size:22px;color:#173b60}
 .tag{
   background:#e8f2ff;color:#245b91;
-  padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold
+  padding:5px 12px;border-radius:20px;
+  font-size:12px;font-weight:bold
 }
 .project-card p{color:#667587;margin:15px 0}
 .project-link{color:#2563a6;font-weight:700}
@@ -127,7 +124,9 @@ section{padding:75px 0}
 .contact{background:#eaf0f7}
 .contact-card{background:white;padding:23px;border-radius:10px}
 .contact-card p{margin:9px 0;color:#526477}
-.contact-card a{color:#245b91;font-weight:600;overflow-wrap:anywhere}
+.contact-card a{
+  color:#245b91;font-weight:600;overflow-wrap:anywhere
+}
 
 footer{
   background:#101e32;color:#bdcbd9;
@@ -137,4 +136,194 @@ footer{
 @media(max-width:750px){
   .hero{padding:65px 0}
   .hero-content,.about-grid,.contact-grid{grid-template-columns:1fr}
-  .profile{grid-row:1;width:160px;height:160
+  .profile{grid-row:1;width:160px;height:160px}
+  .skills{grid-template-columns:repeat(2,1fr)}
+  .nav-links{gap:12px}
+  .nav-links a{font-size:12px}
+  section{padding:55px 0}
+}
+@media(max-width:430px){
+  nav{align-items:flex-start;padding:15px 0;flex-direction:column}
+  .nav-links{width:100%;justify-content:space-between}
+  .nav-links a{font-size:11px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+  <a href="#" class="logo">ANDAPPA<span>.</span></a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#project">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container hero-content">
+
+  <div>
+    <div class="small-title">Computer Science Engineering Student</div>
+
+    <h1>Hello, I'm<br><span>Andappa G.</span></h1>
+
+    <p>
+      I am a third-year B.E. Computer Science Engineering student
+      at Maratha Mandal's Engineering College, Belagavi.
+      I enjoy learning web technologies and developing practical projects.
+    </p>
+
+    <div class="buttons">
+      <a class="btn btn-primary" href="Andappa_Resume.pdf" target="_blank">View Resume ↗</a>
+      <a class="btn btn-outline" href="biodata.html">My Biodata</a>
+    </div>
+  </div>
+
+  <img
+    src="profile.jpg"
+    alt="Andappa Profile Photo"
+    class="profile"
+  >
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+  <div class="section-heading">
+    <span>Introduction</span>
+    <h2>About Me</h2>
+    <p>Get to know more about my background and interests.</p>
+  </div>
+
+  <div class="about-grid">
+    <div class="card">
+      <h3>Who I Am</h3>
+      <p>
+        I am a Computer Science Engineering student interested in
+        programming, web development and technology.
+        I am continuously improving my technical knowledge
+        through academic learning and practical projects.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Education</h3>
+      <div class="info-line"><strong>Degree:</strong> B.E. Computer Science Engineering</div>
+      <div class="info-line"><strong>College:</strong> Maratha Mandal's Engineering College</div>
+      <div class="info-line"><strong>Location:</strong> Belagavi, Karnataka</div>
+      <div class="info-line"><strong>Year:</strong> 3rd Year</div>
+      <div class="info-line"><strong>CGPA:</strong> 7.5</div>
+      <div class="info-line"><strong>Graduation:</strong> 2028</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="background:white">
+<div class="container">
+  <div class="section-heading">
+    <span>My Expertise</span>
+    <h2>Technical Skills</h2>
+    <p>Technologies I have learned and used in my projects.</p>
+  </div>
+
+  <div class="skills">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">PHP</div>
+    <div class="skill">MySQL</div>
+  </div>
+</div>
+</section>
+
+<!-- PROJECT -->
+<section id="project">
+<div class="container">
+  <div class="section-heading">
+    <span>My Work</span>
+    <h2>Academic Project</h2>
+    <p>Some practical work from my engineering studies.</p>
+  </div>
+
+  <div class="project-card">
+    <div class="project-top">
+      <h3>AgriCollect</h3>
+      <span class="tag">Mini Project</span>
+    </div>
+
+    <p><strong>Agriculture Marketplace</strong></p>
+
+    <p>
+      AgriCollect is an online agriculture marketplace concept
+      designed to connect farmers and customers.
+      It includes product browsing and marketplace-related features.
+    </p>
+
+    <div class="info-line">
+      <strong>Technologies:</strong> PHP · MySQL · HTML · CSS · JavaScript
+    </div>
+
+    <a class="project-link"
+       href="https://github.com/Raju2027-hash/AgriCollect"
+       target="_blank" rel="noopener">
+       View Project on GitHub ↗
+    </a>
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="container">
+  <div class="section-heading">
+    <span>Get In Touch</span>
+    <h2>Contact Me</h2>
+    <p>Feel free to connect with me.</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>Email</h3>
+      <p><a href="mailto:rg192900@gmail.com">rg192900@gmail.com</a></p>
+    </div>
+
+    <div class="contact-card">
+      <h3>GitHub</h3>
+      <p>
+        <a href="https://github.com/Raju2027-hash"
+           target="_blank" rel="noopener">
+           github.com/Raju2027-hash
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:30px">
+    <a class="btn btn-primary" href="biodata.html">View Complete Biodata</a>
+  </div>
+</div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Andappa G | Developer Portfolio
+</footer>
+
+</body>
+</html>
+```
