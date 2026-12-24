@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -61,13 +61,19 @@ nav{
 .btn-primary{background:#60a5fa;color:#10243a}
 .btn-outline{border:1px solid #a9c8e8;color:white}
 .btn:hover{transform:translateY(-3px);opacity:.9}
+
+/* Profile Photo */
 .profile{
-  width:230px;height:230px;border-radius:50%;
-  background:linear-gradient(135deg,#245b91,#60a5fa);
+  width:230px;
+  height:230px;
+  border-radius:50%;
+  object-fit:cover;
+  object-position:center;
   border:7px solid #ffffff25;
-  display:flex;align-items:center;justify-content:center;
-  margin:auto;font-size:75px;font-weight:800;color:white;
-  box-shadow:0 15px 40px #0004
+  display:block;
+  margin:auto;
+  box-shadow:0 15px 40px #0004;
+  background:#245b91;
 }
 
 /* Sections */
@@ -135,10 +141,11 @@ footer{
   text-align:center;padding:23px;font-size:13px
 }
 
+/* Mobile */
 @media(max-width:750px){
   .hero{padding:65px 0}
   .hero-content,.about-grid,.contact-grid{grid-template-columns:1fr}
-  .profile{grid-row:1;width:160px;height:160px;font-size:55px}
+  .profile{grid-row:1;width:160px;height:160px}
   .skills{grid-template-columns:repeat(2,1fr)}
   .nav-links{gap:12px}
   .nav-links a{font-size:12px}
@@ -173,22 +180,31 @@ footer{
 <!-- HERO -->
 <section class="hero">
 <div class="container hero-content">
+
   <div>
     <div class="small-title">Computer Science Engineering Student</div>
+
     <h1>Hello, I'm<br><span>Andappa G.</span></h1>
+
     <p>
       I am a third-year B.E. Computer Science Engineering student
       at Maratha Mandal's Engineering College, Belagavi.
       I enjoy learning web technologies and developing practical projects.
     </p>
+
     <div class="buttons">
       <a class="btn btn-primary" href="Andappa_Resume.pdf" target="_blank">View Resume ↗</a>
       <a class="btn btn-outline" href="biodata.html">My Biodata</a>
     </div>
   </div>
 
-  <!-- Replace AG with your photo later -->
-  <div class="profile">AG</div>
+  <!-- Profile Photo -->
+  <img
+    src="profile.webp"
+    alt="Andappa Profile Photo"
+    class="profile"
+  >
+
 </div>
 </section>
 
@@ -258,15 +274,19 @@ footer{
       <h3>AgriCollect</h3>
       <span class="tag">Mini Project</span>
     </div>
+
     <p><strong>Agriculture Marketplace</strong></p>
+
     <p>
       AgriCollect is an online agriculture marketplace concept
       designed to connect farmers and customers.
       It includes product browsing and marketplace-related features.
     </p>
+
     <div class="info-line">
       <strong>Technologies:</strong> PHP · MySQL · HTML · CSS · JavaScript
     </div>
+
     <a class="project-link"
        href="https://github.com/Raju2027-hash/AgriCollect"
        target="_blank" rel="noopener">
@@ -290,6 +310,7 @@ footer{
       <h3>Email</h3>
       <p><a href="mailto:rg192900@gmail.com">rg192900@gmail.com</a></p>
     </div>
+
     <div class="contact-card">
       <h3>GitHub</h3>
       <p>
@@ -315,3 +336,4 @@ footer{
 
 </body>
 </html>
+```
