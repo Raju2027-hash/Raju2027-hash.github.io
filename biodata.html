@@ -8,75 +8,164 @@
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+
 body{
   font-family:Segoe UI,Arial,sans-serif;
-  background:#f3f6fb;color:#243449;line-height:1.7
+  background:#f3f6fb;
+  color:#243449;
+  line-height:1.7;
 }
-.container{width:92%;max-width:850px;margin:40px auto}
+
+.container{
+  width:92%;
+  max-width:850px;
+  margin:40px auto;
+}
+
 .back{
-  display:inline-block;margin-bottom:18px;
-  color:#245b91;font-weight:700
+  display:inline-block;
+  margin-bottom:18px;
+  color:#245b91;
+  font-weight:700;
 }
+
 .profile-header{
   background:linear-gradient(125deg,#10243a,#245b91);
-  padding:35px;color:white;border-radius:15px 15px 0 0
+  padding:35px;
+  color:white;
+  border-radius:15px 15px 0 0;
 }
-.profile-header h1{font-size:32px;margin-bottom:5px}
+
+.profile-header h1{
+  font-size:32px;
+  margin-bottom:5px;
+}
+
 .profile-header p{color:#d8e5f2}
+
 .initials{
-  width:75px;height:75px;border-radius:50%;
-  display:flex;align-items:center;justify-content:center;
-  background:#ffffff20;border:2px solid #ffffff50;
-  font-size:25px;font-weight:bold;margin-bottom:15px
+  width:75px;
+  height:75px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#ffffff20;
+  border:2px solid #ffffff50;
+  font-size:25px;
+  font-weight:bold;
+  margin-bottom:15px;
 }
+
 .content{
-  background:white;padding:30px;
-  border:1px solid #e4eaf1;border-radius:0 0 15px 15px;
-  box-shadow:0 10px 30px #142b4509
+  background:white;
+  padding:30px;
+  border:1px solid #e4eaf1;
+  border-radius:0 0 15px 15px;
+  box-shadow:0 10px 30px #142b4509;
 }
+
 .section{margin-bottom:30px}
+
 .section h2{
-  color:#245b91;font-size:17px;
+  color:#245b91;
+  font-size:17px;
   border-bottom:2px solid #e6edf5;
-  padding-bottom:9px;margin-bottom:15px
+  padding-bottom:9px;
+  margin-bottom:15px;
 }
+
 .row{
-  display:grid;grid-template-columns:190px 1fr;
-  gap:12px;padding:10px 0;
-  border-bottom:1px solid #edf0f4
+  display:grid;
+  grid-template-columns:190px 1fr;
+  gap:12px;
+  padding:10px 0;
+  border-bottom:1px solid #edf0f4;
 }
-.label{color:#718096;font-weight:600}
+
+.label{
+  color:#718096;
+  font-weight:600;
+}
+
 .value{color:#25374b}
-a{color:#245b91;text-decoration:none;font-weight:600}
-.skills{display:flex;flex-wrap:wrap;gap:10px}
+
+a{
+  color:#245b91;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
 .skill{
-  background:#edf4fc;color:#245b91;
-  padding:8px 14px;border-radius:7px;font-weight:700;font-size:14px
+  background:#edf4fc;
+  color:#245b91;
+  padding:8px 14px;
+  border-radius:7px;
+  font-weight:700;
+  font-size:14px;
 }
+
 .project{
-  background:#f5f8fc;border-left:4px solid #245b91;
-  padding:18px;border-radius:8px
+  background:#f5f8fc;
+  border-left:4px solid #245b91;
+  padding:18px;
+  border-radius:8px;
 }
-.project h3{color:#183d63;margin-bottom:7px}
+
+.project h3{
+  color:#183d63;
+  margin-bottom:7px;
+}
+
 .project p{color:#64748b}
-.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
-.btn{
-  display:inline-block;padding:11px 19px;
-  border-radius:7px;background:#173b60;color:white
+
+.buttons{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:25px;
 }
-.btn.secondary{background:#eaf1f9;color:#245b91}
-footer{text-align:center;color:#718096;padding:20px;font-size:13px}
+
+.btn{
+  display:inline-block;
+  padding:11px 19px;
+  border-radius:7px;
+  background:#173b60;
+  color:white;
+}
+
+.btn.secondary{
+  background:#eaf1f9;
+  color:#245b91;
+}
+
+footer{
+  text-align:center;
+  color:#718096;
+  padding:20px;
+  font-size:13px;
+}
 
 @media(max-width:560px){
   .container{margin:20px auto}
   .content{padding:20px}
-  .row{grid-template-columns:1fr;gap:2px}
+  .row{
+    grid-template-columns:1fr;
+    gap:2px;
+  }
   .profile-header{padding:25px}
 }
 </style>
 </head>
 
 <body>
+
 <div class="container">
 
 <a class="back" href="index.html">← Back to Portfolio</a>
@@ -85,11 +174,12 @@ footer{text-align:center;color:#718096;padding:20px;font-size:13px}
   <div class="initials">AG</div>
   <h1>Andappa G</h1>
   <p>Computer Science Engineering Student</p>
-  <p>Belagavi, Karnataka, India</p>
+  <p>Koppal, Karnataka, India</p>
 </div>
 
 <div class="content">
 
+<!-- PERSONAL INFORMATION -->
 <div class="section">
   <h2>01. Personal Information</h2>
 
@@ -100,38 +190,65 @@ footer{text-align:center;color:#718096;padding:20px;font-size:13px}
 
   <div class="row">
     <div class="label">Date of Birth</div>
-    <div class="value">Not displayed publicly</div>
+    <div class="value">07/04/2005</div>
+  </div>
+
+  <div class="row">
+    <div class="label">Gender</div>
+    <div class="value">Male</div>
+  </div>
+
+  <div class="row">
+    <div class="label">Nationality</div>
+    <div class="value">Indian</div>
+  </div>
+
+  <div class="row">
+    <div class="label">Languages Known</div>
+    <div class="value">English, Hindi, Kannada</div>
   </div>
 
   <div class="row">
     <div class="label">Address</div>
-    <div class="value">Belagavi, Karnataka, India</div>
+    <div class="value">
+      At Post Chickenkoppa, Taluk Kuknoor,
+      District Koppal, Karnataka
+    </div>
   </div>
 
   <div class="row">
-    <div class="label">Contact Details</div>
-    <div class="value">Contact through email</div>
+    <div class="label">Mobile Number</div>
+    <div class="value">
+      <a href="tel:8217638658">8217638658</a>
+    </div>
   </div>
 
   <div class="row">
     <div class="label">Email</div>
     <div class="value">
-      <a href="mailto:rg192900@gmail.com">rg192900@gmail.com</a>
+      <a href="mailto:rg192900@gmail.com">
+        rg192900@gmail.com
+      </a>
     </div>
   </div>
 </div>
 
+<!-- EDUCATION -->
 <div class="section">
   <h2>02. Educational Qualification</h2>
 
   <div class="row">
     <div class="label">Degree</div>
-    <div class="value">B.E. – Computer Science Engineering</div>
+    <div class="value">
+      B.E. – Computer Science Engineering
+    </div>
   </div>
 
   <div class="row">
     <div class="label">Institution</div>
-    <div class="value">Maratha Mandal's Engineering College, Belagavi</div>
+    <div class="value">
+      Maratha Mandal's Engineering College, Belagavi
+    </div>
   </div>
 
   <div class="row">
@@ -150,8 +267,10 @@ footer{text-align:center;color:#718096;padding:20px;font-size:13px}
   </div>
 </div>
 
+<!-- SKILLS -->
 <div class="section">
   <h2>03. Technical Skills</h2>
+
   <div class="skills">
     <span class="skill">HTML</span>
     <span class="skill">CSS</span>
@@ -161,16 +280,24 @@ footer{text-align:center;color:#718096;padding:20px;font-size:13px}
   </div>
 </div>
 
+<!-- PROJECT -->
 <div class="section">
   <h2>04. Academic Project</h2>
+
   <div class="project">
     <h3>AgriCollect – Agriculture Marketplace</h3>
+
     <p>
       An online agriculture marketplace concept designed to
       connect farmers and customers through product browsing
       and marketplace-related features.
     </p>
-    <p><strong>Technologies:</strong> PHP, MySQL, HTML, CSS, JavaScript</p>
+
+    <p>
+      <strong>Technologies:</strong>
+      PHP, MySQL, HTML, CSS, JavaScript
+    </p>
+
     <p>
       <a href="https://github.com/Raju2027-hash/AgriCollect"
          target="_blank" rel="noopener">
@@ -180,8 +307,10 @@ footer{text-align:center;color:#718096;padding:20px;font-size:13px}
   </div>
 </div>
 
+<!-- ONLINE PROFILE -->
 <div class="section">
   <h2>05. Online Profile</h2>
+
   <div class="row">
     <div class="label">GitHub</div>
     <div class="value">
@@ -193,14 +322,25 @@ footer{text-align:center;color:#718096;padding:20px;font-size:13px}
   </div>
 </div>
 
+<!-- BUTTONS -->
 <div class="buttons">
-  <a class="btn" href="Andappa_Resume.pdf" target="_blank">View Resume PDF ↗</a>
-  <a class="btn secondary" href="index.html">Back to Portfolio</a>
+  <a class="btn"
+     href="Andappa_Resume.pdf"
+     target="_blank">
+     View Resume PDF ↗
+  </a>
+
+  <a class="btn secondary" href="index.html">
+    Back to Portfolio
+  </a>
 </div>
 
 </div>
 </div>
 
-<footer>© 2026 Andappa G | Personal Biodata</footer>
+<footer>
+  © 2026 Andappa G | Personal Biodata
+</footer>
+
 </body>
 </html>
